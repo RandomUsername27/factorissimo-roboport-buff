@@ -1,0 +1,12 @@
+{
+  "name": "factorissimo-roboport-buff",
+  "version": "1.0.1",
+  "title": "Factorissimo Logistic Roboport",
+  "author": "RandomBruh",
+  "factorio_version": "2.0",
+  "dependencies": [
+    "base",
+    "factorissimo-2-notnotmelon"
+  ],
+  "description": "Increases the logistics radius of the Factorissimo 3 roboport to cover the whole factory building, also adds 7 slots for robots"
+}
